@@ -17,9 +17,9 @@ source python3-venv/bin/activate
 # Instale a dependências:
 
 ```bash
-git clone https://github.com/shxll/Finalrecon.git
+sudo git clone https://github.com/shxll/Finalrecon.git
 cd Finalrecon/
-pip3 install -r requirements.txt
+sudo pip3 install -r requirements.txt
 ```
 
 # Uso
